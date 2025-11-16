@@ -1,0 +1,171 @@
+name,email,phone,relevant_skills,gaps,cv_score,fast_track,further_analysis,outcome_reason,outcome,errors
+John Doe,johndoe@example.com,+61 400 123 456,"* SQL 
+* Data analysis 
+* Experience working with large, diverse datasets (implied by collecting and cleaning sales and marketing data)
+* Experience communicating complex concepts to non-technical teams (implied by assisting in preparing presentations for management)
+* Bachelor's degree in a related field (Business Administration with a minor in Business Analytics) 
+* Experience with cloud or big data tools is not mentioned, but experience with Microsoft Excel is, which shows some data handling skills","* Python
+* R
+* scikit-learn
+* TensorFlow
+* PyTorch
+* GPT
+* BERT
+* DALL·E
+* AWS
+* GCP
+* Azure
+* Spark
+* Hadoop
+* Machine learning
+* Generative AI
+* Predictive analytics
+* Statistics
+* Mathematics
+* Computer science
+* Prompt engineering
+* Algorithm development
+* Experience coding in Python
+* Hands-on experience with machine learning frameworks
+* Experience with Generative AI models
+* Experience working with large, diverse datasets
+* Experience building, fine-tuning, and deploying machine learning and Generative AI models
+* Experience with cloud experience 
+* PhD in a related field 
+* Bachelor's or Master's degree in Data Science, Computer Science, AI, Statistics, Mathematics, or a related field",1,N,Y,"Here's an explanation of the candidate assessment using dot points:
+
+**Overview of the Candidate Assessment:**
+The candidate assessment is a evaluation of a candidate's skills and qualifications for a specific role, likely in the field of data science or artificial intelligence.
+
+**Matched Skills:**
+The candidate has the following matched skills:
+* SQL skills
+* Data analysis experience
+* Experience working with large, diverse datasets
+* Experience communicating complex concepts to non-technical teams
+* Bachelor's degree in a related field (Business Administration with a minor in Business Analytics)
+* Experience with Microsoft Excel, demonstrating some data handling skills
+
+**Missing Skills:**
+The candidate is missing the following skills:
+* Programming languages such as Python, R
+* Machine learning frameworks like scikit-learn, TensorFlow, PyTorch
+* Experience with cloud platforms like AWS, GCP, Azure
+* Experience with big data tools like Spark, Hadoop
+* Knowledge of statistics, mathematics, and computer science
+* Experience with Generative AI models and prompt engineering
+* Algorithm development and deployment experience
+* PhD in a related field or a Bachelor's/Master's degree in Data Science, Computer Science, AI, or a related field
+
+**Assessment Outcome:**
+The candidate's score is 1, indicating that they do not meet the required skills and qualifications for the role.
+The branch outcome is that the candidate requires further analysis before a decision can be made, suggesting that the candidate may need to undergo additional evaluations or provide more information to demonstrate their qualifications.",No Interview,
+Alex Johnson,alex.johnson@example.com,0411 987 654,"* Python
+* R
+* SQL
+* scikit-learn
+* TensorFlow
+* PyTorch
+* AWS
+* Azure
+* Machine learning
+* Generative AI
+* Predictive analytics
+* Data analysis
+* Statistics
+* Mathematics
+* Computer science
+* Prompt engineering
+* Data visualization
+* Algorithm development
+* Experience coding in Python
+* Hands-on experience with machine learning frameworks
+* Experience with Generative AI models, including fine-tuning and deployment
+* Experience working with large, diverse datasets
+* Experience building, fine-tuning, and deploying machine learning and Generative AI models
+* Experience collaborating with cross-functional teams
+* Experience communicating complex AI concepts to non-technical teams
+* Experience with cloud experience (AWS, Azure)
+* Bachelor's or Master's degree in Data Science, Computer Science, AI, Statistics, Mathematics, or a related field","* GCP experience
+* Hadoop experience
+* Spark experience
+* BERT experience
+* DALL·E experience
+* GPT experience
+* Mathematics skills
+* PhD in a related field 
+* Experience with algorithm development 
+* Experience with predictive analytics 
+* Experience with statistics 
+* Experience with computer science 
+* Experience with large, diverse datasets 
+* Experience with big data tools 
+* Experience communicating complex AI concepts to non-technical teams",5,Y,N,Candidate CV scored 4+/5 and is therefore fast-tracked for interview,Interview,
+Jane Smith,janesmith@example.com,+61 412 345 678,"* Python
+* SQL
+* scikit-learn
+* TensorFlow
+* Machine learning
+* Data analysis
+* Bachelor's degree in a related field (Data Analysis, Minor in Data Science)
+* Experience coding in Python
+* Hands-on experience with machine learning frameworks
+* Experience working with large, diverse datasets
+* Experience building, fine-tuning, and deploying machine learning models
+* Experience collaborating with cross-functional teams 
+* Experience communicating complex concepts to non-technical teams","* R
+* PyTorch
+* GPT
+* BERT
+* DALL·E
+* AWS
+* GCP
+* Azure
+* Spark
+* Hadoop
+* Generative AI
+* Predictive analytics
+* Statistics
+* Mathematics
+* Computer science
+* Prompt engineering
+* Algorithm development
+* Experience with large, diverse datasets
+* Experience building, fine-tuning, and deploying machine learning and Generative AI models
+* Experience collaborating with cross-functional teams
+* Experience communicating complex AI concepts to non-technical teams
+* Cloud experience 
+* PhD in a related field",3,N,Y,"Here's an explanation of the candidate assessment using dot points:
+
+**Overview of the Candidate Assessment:**
+* The candidate's skills and experience have been evaluated against the required skills for a role.
+* The assessment has identified both matched and missing skills.
+* A score has been assigned based on the candidate's skills and experience.
+
+**Matched Skills:**
+* The candidate has skills in:
+	+ Programming languages: Python
+	+ Data management: SQL
+	+ Machine learning frameworks: scikit-learn, TensorFlow
+	+ Data analysis and machine learning
+	+ Education: Bachelor's degree in a related field with a minor in Data Science
+	+ Experience with Python, machine learning frameworks, and large datasets
+	+ Collaboration and communication skills
+
+**Missing Skills:**
+* The candidate lacks skills in:
+	+ Programming languages: R, PyTorch
+	+ AI models: GPT, BERT, DALL·E
+	+ Cloud platforms: AWS, GCP, Azure
+	+ Big data tools: Spark, Hadoop
+	+ Advanced AI concepts: Generative AI, Predictive analytics
+	+ Mathematical and statistical skills
+	+ Computer science fundamentals
+	+ Specialized skills: Prompt engineering, Algorithm development
+	+ Advanced education: PhD in a related field
+	+ Cloud experience
+
+**Assessment Outcome:**
+* The candidate has been assigned a score of 3.
+* The branch outcome is that the candidate requires further analysis before a decision can be made.
+* This suggests that while the candidate has some relevant skills and experience, there are significant gaps that need to be addressed before they can be considered for the role.",No Interview,

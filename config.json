@@ -1,0 +1,10 @@
+{
+    "llm_model": "llama-3.3-70b-versatile",
+    "temperature": 0.1,
+    "top_p": 0.5,
+    "seed": 123,
+    "logfile": "output/log.txt",
+    "cv_folder": "input/cv",
+    "jd_path": "input/jd/JD.pdf",
+    "outcome_path": "output/outcome.csv"
+}
